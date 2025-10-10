@@ -4,6 +4,7 @@ module MAC #(parameter WIDTH = 8)(
     output reg [2*WIDTH-1:0] acc
 );
     wire [2*WIDTH-1:0 ] product;
+    
         mul m1 (
         .a(a),
         .b(b),
